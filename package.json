@@ -1,0 +1,23 @@
+{
+  "name": "jscad-dev-template",
+  "version": "0.1.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "npx tsc",
+    "watch:ts": "nodemon --watch src -e ts --exec 'npx tsc && npx jscad dist/main.js -o dist/output.stl'",
+    "watch:stl": "f3d dist/output.stl --watch",
+    "watch": "npm run watch:stl & npm run watch:ts"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@jscad/cli": "^2.3.6",
+    "@types/node": "^24.10.1",
+    "nodemon": "^3.1.11",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@jscad/modeling": "^2.12.6"
+  }
+}
