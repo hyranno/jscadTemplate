@@ -6,6 +6,8 @@ RUN \
   apt-get update && \
   apt-get install -y -q \
     wget \
+    libx11-dev \
+    mesa-common-dev \
   && \
   (\
     cd /tmp && \
